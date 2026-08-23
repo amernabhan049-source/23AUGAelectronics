@@ -1,0 +1,6 @@
+{
+  "name": "A Electronics",
+  "description": "Modern electronics retail web application for A Electronics based in Dubai, featuring featured products, deals of the week banner, why shop with us trust strip, interactive catalog, and full cart management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
